@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Maket_Ovcharenko</string>
+    <string name="Log">Login</string>
+    <string name="mail">Email</string>
+    <string name ="vvod">отправить</string>
+    <string name="vvod_mail">введите почту</string>
+    <string name="vvod_log">введите логин</string>
+</resources>
